@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root { height: 100%; }
+}
+
+@layer components {
+  .gradient-text {
+    @apply bg-gradient-to-r from-slate-700 to-blue-700 bg-clip-text text-transparent;
+  }
+  .gradient-btn {
+    @apply inline-flex items-center justify-center rounded-lg px-4 py-2 font-semibold text-white bg-gradient-to-r from-slate-700 to-blue-700 hover:from-slate-800 hover:to-blue-800 transition-transform duration-200 active:scale-95 shadow;
+  }
+  .card {
+    @apply bg-white border border-gray-200 rounded-xl shadow-card;
+  }
+  .professional-btn {
+    @apply inline-flex items-center justify-center rounded-lg px-4 py-2 font-semibold text-white bg-slate-700 hover:bg-slate-800 transition-colors duration-200 shadow-sm;
+  }
+  .accent-btn {
+    @apply inline-flex items-center justify-center rounded-lg px-4 py-2 font-semibold text-white bg-blue-600 hover:bg-blue-700 transition-colors duration-200 shadow-sm;
+  }
+}
+
